@@ -1,4 +1,4 @@
-window.addEventListener('load', () => {
+document.addEventListener('DOMContentLoaded', () => {
   let loadFlag = false
   const openSearch = () => {
     const bodyStyle = document.body.style
