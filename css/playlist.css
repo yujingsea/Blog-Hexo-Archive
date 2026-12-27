@@ -1,0 +1,79 @@
+#article-container .aplayer {
+  --accent: #ff4081;
+  background: var(--card-bg);
+  color: var(--font-color);
+  box-shadow: 0 2px 8px rgb(0 0 0 / 14%);
+  border-radius: 4px;
+  overflow: hidden;
+  font-size: 14px;
+  line-height: 1.5;
+}
+#article-container .aplayer a {
+  color: inherit;
+  text-decoration: none;
+}
+.aplayer .playlist-head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-right: 14px;
+}
+#article-container .aplayer .playlist-cover {
+  width: 72px;
+  height: 72px;
+  object-fit: cover;
+  margin: 0;
+  border-radius: 0;
+}
+.aplayer .playlist-head strong {
+  display: block;
+  color: var(--text-highlight-color);
+  font-size: 16px;
+}
+.aplayer .playlist-head small {
+  font-size: 12px;
+}
+.aplayer .playlist-head .fa-external-link-alt {
+  margin-left: auto;
+  color: var(--accent);
+}
+.aplayer .aplayer-list {
+  max-height: 340px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+}
+.aplayer .playlist-track {
+  display: grid;
+  grid-template-columns: 2em minmax(0, 1fr) minmax(0, 40%);
+  align-items: center;
+  gap: 8px;
+  min-height: 36px;
+  padding: 5px 14px 5px 10px;
+  border-left: 3px solid transparent;
+  border-top: 1px solid rgb(127 127 127 / 12%);
+  overflow-wrap: anywhere;
+}
+.aplayer .playlist-track:nth-child(odd) {
+  background: rgb(127 127 127 / 5%);
+}
+.aplayer .aplayer-list-index,
+.aplayer .aplayer-list-author,
+.aplayer .playlist-head small {
+  opacity: .78;
+  font-size: 12px;
+}
+.aplayer .aplayer-list-author {
+  text-align: right;
+}
+.aplayer .playlist-track:is(:hover, :focus-visible) {
+  background: rgb(255 64 129 / 8%);
+  border-left-color: var(--accent);
+}
+.aplayer a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+.aplayer .playlist-head:hover strong,
+.aplayer .playlist-track:is(:hover, :focus-visible) .aplayer-list-index {
+  color: var(--accent);
+}
